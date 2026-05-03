@@ -1,14 +1,17 @@
 def calculate_grade(score):
-    if (score >= 90):
+    if (100 >= score >= 90):
         return 'A'
-    elif(score >= 80): 
+    elif(89 >= score >= 80): 
         return 'B'
-    elif(score >= 70): 
+    elif(79 >= score >= 70): 
         return 'C'
-    elif(score >= 60): 
+    elif(69 >= score >= 60): 
         return 'D'
-    elif(score >= 50): 
+    elif(59 >= score >= 50): 
         return 'E'
-    else: 
+    elif(49 >= score >= 0): 
         return 'F'
+    else:
+        return 'an invalid score'
+
     
